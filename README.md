@@ -37,11 +37,11 @@ The key words **`MUST`**, **`MUST NOT`**, **`SHOULD`**, **`SHOULD NOT`**, and **
 
 ## 2. The OCM Model (Object, Component, Message)
 
-Every MOBBLOC system consists of three distinct primitives:
+Every MOBBLOC system consists of three distinct primitives, divided strictly into **black boxes** and **white boxes**:
 
 1. **Object (Black Box):** An autonomous unit with a unique identity and exclusively owned mutable state. Its internals are hidden behind an impenetrable wall; nothing outside may inspect or mutate its state directly.
-2. **Component (Passive Data / Value):** Immutable or passed-by-value data structures (DTOs, numbers, strings, records, snapshots) that carry no hidden mutable state and no external side effects.
-3. **Message:** A passive stimulus—carrying only Components (values) and/or opaque handles—sent from one Object to another to invoke behaviour or return an outcome.
+2. **Component (White Box — Passive Data / Value):** Immutable or passed-by-value data structures (DTOs, numbers, strings, records, snapshots). Unlike an Object, a Component is a **white box**: its structure is completely transparent, and it carries no hidden mutable state and no external side effects.
+3. **Message (White Box — Passive Stimulus):** A transparent, passive carrier—containing only Components (values) and/or opaque handles—sent from one Object to another to invoke behaviour or return an outcome. Like a Component, a Message is a **white box**: it has no hidden internal state or autonomous behaviour of its own.
 
 ### Dependency Rule (Opaque Handles)
 
