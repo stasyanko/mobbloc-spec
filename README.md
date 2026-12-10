@@ -1,6 +1,6 @@
 # The MOBBLOC Specification
 
-> **Version:** 1.0.0-draft  
+> **Version:** 0.1.0 
 > **Status:** Working Specification  
 > **Article:** [AI-native OOP, Part 2: The MOBBLOC Principles](https://bintree.org/posts/ai-native-oop-part-2-mobbloc/)  
 > **Author:** Stas Yankovskiy
