@@ -1,13 +1,13 @@
 # The MOBBLOC Specification
 
-> **Version:** 0.1.0 
+> **Version:** 0.1.0  
 > **Status:** Working Specification  
 > **Article:** [AI-native OOP, Part 2: The MOBBLOC Principles](https://bintree.org/posts/ai-native-oop-part-2-mobbloc/)  
 > **Author:** Stas Yankovskiy
 
 ![MOBBLOC Logo](./assets/mobbloc-logo.png)
 
-**MOBBLOC** (**M**essaging, **O**bjects are **B**lack **B**oxes, **L**aw **o**f **C**ompatibility) is a cybernetic, language-agnostic foundation for Object-Oriented Design (OOD). It defines universal principles for building complex systems at any scale—from functions and classes to modules, microservices, and AI agents—that are simple and clear to both **system analysts** and **software engineers**, while establishing strict, unambiguous boundaries for **AI systems**.
+**MOBBLOC** (**M**essaging, **O**bjects are **B**lack **B**oxes, **L**aw **o**f **C**ompatibility) is a cybernetic, language-agnostic foundation for designing, building, and evolving complex systems at any scale. The principles remain identical across the entire software lifecycle, while each discipline—**system analysts**, **software engineers**, and **AI systems**—applies them using its own tools.
 
 ---
 
@@ -19,13 +19,13 @@ Classic OOP textbooks often confuse **paradigm**, **principles**, and **mechanis
 - **Principles (MOBBLOC)** — universal, language-independent rules grounded in cybernetics that define **what** must hold in a system to achieve that goal at any scale.
 - **Mechanisms** — concrete engineering tools that define **how** a specific language, framework, or runtime implements those principles in practice (virtual dispatch, HTTP/gRPC, message queues, `private` fields, OS containers, static types, timeouts, etc.).
 
-### Who MOBBLOC Is For
+### Same Principles, Different Tools
 
-MOBBLOC is **not** a set of code-level rules for programmers alone. It establishes a single, accessible design language across the entire software delivery lifecycle:
+MOBBLOC is **not** a set of code-level rules for programmers alone. It establishes a single set of boundary principles across the whole team, while leaving every role free to use its own tools:
 
-- **System Analysts:** Provides a simple, technology-neutral way to specify system boundaries, accepted inputs, expected outcomes, and failure scenarios directly in technical requirements—without relying on programming-language syntax.
-- **Software Engineers:** Translates those exact boundary specifications into isolated **black boxes (Objects)** that communicate via passive **Messages**, in any language or runtime that provides mechanisms to enforce black-box boundaries and message passing—keeping architecture and code aligned.
-- **AI Systems and Agents:** Establishes clear, finite contracts and strict isolation boundaries so AI coding agents can generate, integrate, and verify software without architectural drift or hidden state leaks.
+- **System Analysts** apply MOBBLOC using Sequence and C4 diagrams, Bounded Contexts, OpenAPI/AsyncAPI schemas, and boundary/failure tables—specifying black-box interfaces, valid cases, and failure handling without writing code.
+- **Software Engineers** apply the exact same principles through Object-Oriented Programming (and any languages or runtimes that support black-box isolation and message passing), translating those specifications into classes, actors, modules, or services.
+- **AI Systems and Agents** operate on structured specifications, schemas, and automated contract checks, using MOBBLOC boundaries to generate, integrate, and verify software without architectural drift.
 
 This specification defines the normative boundary model (**OCM**) and the three **MOBBLOC** principles. Any language, framework, or distributed architecture that provides a way to create black boxes whose behaviour is invoked through message passing only qualifies as object-oriented under MOBBLOC.
 
